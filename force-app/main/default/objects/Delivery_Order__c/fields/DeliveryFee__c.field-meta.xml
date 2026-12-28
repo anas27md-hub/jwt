@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField>
+    <fullName>DeliveryFee__c</fullName>
+    <type>Currency</type>
+    <precision>10</precision>
+    <scale>8</scale>
+    <inlineHelpText/>
+    <required>true</required>
+    <description>fee for delivery</description>
+    <label>Delivery Fee</label>
+    <securityClassification>Public</securityClassification>
+</CustomField>
